@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery 📸</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="gallery">
+  <nav class="nav">
+    <a href="home.html" data-page="home">Home</a>
+    <a href="gallery.html" data-page="gallery">Gallery</a>
+    <a href="letter.html" data-page="letter">Letter</a>
+    <a href="game.html" data-page="game">Game</a>
+    <a href="badges.html" data-page="badges">Badges</a>
+  </nav>
+  <div class="container">
+    <div class="card big">
+      <h2>Memory Gallery 📸</h2>
+      <p class="muted">Little pieces of us… distance can’t erase love 💖</p>
+
+      <h3 class="section-title">Photos (10)</h3>
+      <div class="grid" id="photoGrid"></div>
+
+      <h3 class="section-title">Videos (5)</h3>
+      <div class="grid" id="videoGrid"></div>
+    </div>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <h3 id="modalTitle"></h3>
+      <p id="modalCaption" class="muted"></p>
+      <div id="modalContent"></div>
+      <div class="btn-group">
+        <button class="pink" id="closeModal">Close 💖</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

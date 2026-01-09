@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Letter 💌</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="letter">
+  <nav class="nav">
+    <a href="home.html" data-page="home">Home</a>
+    <a href="gallery.html" data-page="gallery">Gallery</a>
+    <a href="letter.html" data-page="letter">Letter</a>
+    <a href="game.html" data-page="game">Game</a>
+    <a href="badges.html" data-page="badges">Badges</a>
+  </nav>
+  <div class="container">
+    <div class="card big">
+      <h2>For my beloved Onya 💌</h2>
+      <p class="muted">A letter written with love, distance, and lots of missing you 🥺</p>
+
+      <div class="letter-box">
+        <p id="typing"></p>
+      </div>
+
+      <div class="btn-group" style="grid-template-columns:1fr auto 1fr;align-items:center;">
+        <button class="white" id="prev">← Back</button>
+        <span id="pageNum" class="muted"></span>
+        <button class="pink" id="next">Next →</button>
+      </div>
+
+      <div class="closing hidden" id="closing">
+        <b>Happy birthday, my love. You’re my favorite person, always. — Ahmad 💖</b>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
